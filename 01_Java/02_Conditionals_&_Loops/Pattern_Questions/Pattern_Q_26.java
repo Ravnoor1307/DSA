@@ -24,6 +24,7 @@ public class Pattern_Q_26 {
             }
             System.out.println();
         }
+        sc.close();
     }
 
     static int spiralValue(int i, int j, int n) {
@@ -47,4 +48,5 @@ public class Pattern_Q_26 {
         return start + offset;
 
     }
+    
 }
